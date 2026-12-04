@@ -1,0 +1,18 @@
+{
+  "host": "127.0.0.1",
+  "port": 8899,
+  "state_file": "state.json",
+  "usage_log": "usage.jsonl",
+  "providers": {
+    "provider-a": {
+      "base": "https://api.example.com/v1",
+      "rpm": 20,
+      "daily": 100
+    },
+    "provider-b": {
+      "base": "https://api.example.net/v1",
+      "rpm": 60,
+      "daily": null
+    }
+  }
+}

@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+build/
+dist/
+*.egg-info/
+
+# Local limiter state and logs
+limits.json
+state.json
+usage.jsonl
+rates.json
+*.log
+.agent-guard/
+
+# Local ledger and private check lists
+ledger.csv
+*.local.txt
+demo-runs/
