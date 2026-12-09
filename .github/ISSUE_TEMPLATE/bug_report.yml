@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先删除日志和配置中的 API key、真实端点、额度、账号信息和任务日志。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: 实际结果和期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Python 版本、操作系统、使用的子命令
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: 已脱敏的相关日志
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: 已删除 API key、真实端点、额度和任务日志
+          required: true
+        - label: 已搜索现有 Issue
+          required: true
